@@ -2,7 +2,7 @@
 
 It is possible to switch to gMSAs for most of your scripting needs, and this guide will walk through setting that up.
 
-## KMS Prereqs
+## KMS Prerequisite
 
 You need to add a KDS root key to use gMSAs. If you have not done that yet, you can do it with the below command running as a Domain Administrator:
 
