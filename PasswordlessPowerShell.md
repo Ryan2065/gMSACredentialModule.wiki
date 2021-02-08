@@ -2,6 +2,16 @@
 
 It is possible to switch to gMSAs for most of your scripting needs, and this guide will walk through setting that up.
 
+## KMS Prereqs
+
+You need to add a KDS root key to use gMSAs. If you have not done that yet, you can do it with the below command running as a Domain Administrator:
+
+``` PowerShell
+Add-KDSRootKey -EffectiveImmediately
+```
+
+Please refer to the [Microsoft Docs](https://docs.microsoft.com/en-us/windows-server/security/group-managed-service-accounts/create-the-key-distribution-services-kds-root-key) for any issues on this.
+
 ## Environment Setup
 
 With a gMSA - you set up either an AD account or group to retrieve the password. When working with automation tools like Jenkins, Azure Automation, SMA, or any others, you'll generally have scripts start out as the user running the service. For the purposes of this document, we'll assume this is what's going on.
